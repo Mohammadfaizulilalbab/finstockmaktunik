@@ -1,0 +1,13 @@
+{
+  "name": "finstocks-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Automated testing FinStocks (Modul 5 PKPL) dengan Cypress",
+  "scripts": {
+    "cy:open": "cypress open --e2e --browser chrome",
+    "cy:run": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}

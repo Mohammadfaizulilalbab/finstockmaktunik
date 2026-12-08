@@ -123,7 +123,7 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
               {user?.nama?.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase() || 'U'}
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-sm font-semibold text-white truncate">
+              <p data-cy="sidebar-user-nama" className="text-sm font-semibold text-white truncate">
                 {user?.nama || 'User'}
               </p>
               <p className="text-xs text-white/50 truncate">

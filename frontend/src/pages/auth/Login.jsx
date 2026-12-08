@@ -70,6 +70,7 @@ const Login = () => {
       <form onSubmit={handleSubmit} className="space-y-4">
         <AuthTextField
           id="identifier"
+          data-cy="login-identifier"
           label="Email atau Username"
           icon={User}
           autoComplete="username"
@@ -82,6 +83,7 @@ const Login = () => {
 
         <PasswordField
           id="password"
+          data-cy="login-password"
           label="Password"
           autoComplete="current-password"
           required
@@ -95,7 +97,7 @@ const Login = () => {
         />
 
         <div className="pt-2">
-          <AuthButton isLoading={isLoading} loadingText="Sedang Masuk...">Masuk ke Sistem</AuthButton>
+          <AuthButton data-cy="login-submit" isLoading={isLoading} loadingText="Sedang Masuk...">Masuk ke Sistem</AuthButton>
         </div>
       </form>
 

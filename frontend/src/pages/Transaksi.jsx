@@ -309,6 +309,7 @@ const Transaksi = () => {
         <div className="p-4 border-b border-[#c3c6cf]/30 flex flex-wrap gap-3 bg-white">
           <input 
             type="text" 
+            data-cy="riwayat-search"
             placeholder="Cari ID transaksi, kasir, atau menu..." 
             className="flex-1 min-w-[200px] px-3 py-1.5 border border-[#c3c6cf] rounded-md text-sm outline-none focus:border-[#002444] text-[#191c1e] transition-colors" 
             value={searchTerm}
@@ -316,6 +317,7 @@ const Transaksi = () => {
           />
           <select 
             className="px-3 py-1.5 border border-[#c3c6cf] rounded-md text-sm bg-white outline-none focus:border-[#002444] text-[#191c1e] transition-colors cursor-pointer"
+            data-cy="filter-status"
             value={filterStatus}
             onChange={(e) => setFilterStatus(e.target.value)}
           >
@@ -326,6 +328,7 @@ const Transaksi = () => {
           </select>
           <select 
             className="px-3 py-1.5 border border-[#c3c6cf] rounded-md text-sm bg-white outline-none focus:border-[#002444] text-[#191c1e] transition-colors cursor-pointer"
+            data-cy="filter-kasir"
             value={filterKasir}
             onChange={(e) => setFilterKasir(e.target.value)}
           >
@@ -336,6 +339,7 @@ const Transaksi = () => {
           </select>
           <select 
             className="px-3 py-1.5 border border-[#c3c6cf] rounded-md text-sm bg-white outline-none focus:border-[#002444] text-[#191c1e] transition-colors cursor-pointer"
+            data-cy="filter-metode"
             value={filterMetode}
             onChange={(e) => setFilterMetode(e.target.value)}
           >
@@ -347,6 +351,7 @@ const Transaksi = () => {
           <input 
             type="date" 
             className="px-3 py-1.5 border border-[#c3c6cf] rounded-md text-sm bg-white outline-none focus:border-[#002444] text-[#191c1e] transition-colors cursor-pointer" 
+            data-cy="filter-tanggal"
             value={filterTanggal}
             onChange={(e) => setFilterTanggal(e.target.value)}
           />
@@ -409,23 +414,23 @@ const Transaksi = () => {
             <tbody className="divide-y divide-[#c3c6cf]/20 text-neutral-600 font-medium">
               {sortedTransaksi.length > 0 ? (
                 sortedTransaksi.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage).map((trx) => (
-                  <tr key={trx.id} className="hover:bg-[#f8f9fb] transition-colors">
+                  <tr key={trx.id} data-cy="riwayat-row" className="hover:bg-[#f8f9fb] transition-colors">
                     <td className="py-3 px-6">
-                      <div className="text-xs text-[#002444] font-bold font-mono">{trx.kodeTransaksi || `#T-${trx.id}`}</div>
+                      <div data-cy="riwayat-kode" className="text-xs text-[#002444] font-bold font-mono">{trx.kodeTransaksi || `#T-${trx.id}`}</div>
                       {trx.namaPelanggan && (
                         <div className="text-[10px] text-neutral-500 mt-0.5">{trx.namaPelanggan}</div>
                       )}
                     </td>
-                    <td className="py-3 px-6 text-xs text-neutral-600">
+                    <td data-cy="riwayat-waktu" className="py-3 px-6 text-xs text-neutral-600">
                       {trx.waktu ? new Date(trx.waktu).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-'}
                     </td>
-                    <td className="py-3 px-6 text-xs">{trx.kasir?.nama || 'Kasir'}</td>
-                    <td className="py-3 px-6 text-xs text-neutral-500">
+                    <td data-cy="riwayat-kasir" className="py-3 px-6 text-xs">{trx.kasir?.nama || 'Kasir'}</td>
+                    <td data-cy="riwayat-items" className="py-3 px-6 text-xs text-neutral-500">
                       {trx.items?.map(item => `${item.menu?.nama || 'Item'} x${item.qty || 1}`).join(', ') || 'Tidak ada item'}
                     </td>
-                    <td className="py-3 px-6 text-xs">{trx.metode || '-'}</td>
+                    <td data-cy="riwayat-metode" className="py-3 px-6 text-xs">{trx.metode || '-'}</td>
                     <td className="py-3 px-6 text-xs font-bold font-mono text-[#002444]">{formatRupiah(trx.total || 0)}</td>
-                    <td className="py-3 px-6">{getStatusBadge(trx.status)}</td>
+                    <td data-cy="riwayat-status" className="py-3 px-6">{getStatusBadge(trx.status)}</td>
                     <td className="py-3 px-6 text-right">
                       <div className="flex justify-end gap-2">
                         <button 
@@ -456,7 +461,7 @@ const Transaksi = () => {
                 ))
               ) : (
                 <tr>
-                  <td colSpan="8" className="py-4 text-center text-xs text-neutral-500">
+                  <td colSpan="8" data-cy="riwayat-empty" className="py-4 text-center text-xs text-neutral-500">
                     No data available.
                   </td>
                 </tr>

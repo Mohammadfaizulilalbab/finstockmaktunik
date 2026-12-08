@@ -1,0 +1,202 @@
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Chrome 158 (headless)                                                          │
+  │ Node Version:   v24.21.0 (/Users/macbookpro/.nvm/versions/node/v24.21.0/bin/node)              │
+  │ Specs:          3 found (TC-KASIR-001.cy.js, TC-LOGIN-001.cy.js, TC-RIWAYAT-001.cy.js)         │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-KASIR-001.cy.js                                                              (1 of 3)
+
+
+  TC-KASIR-001 — Kasir (Buat Transaksi)
+    ✓ 1. TCond-020 — Keranjang kosong: total Rp 0 dan tombol simpan nonaktif (1389ms)
+    ✓ 2. TCond-022 — Total berubah sesuai saat jumlah item ditambah dan dikurangi (912ms)
+    ✓ 3. TCond-023 — Mengurangi item bernilai 1 menghapusnya dari keranjang (618ms)
+    ✓ 4. TCond-024 — Total beberapa menu sama dengan jumlah seluruh subtotal (849ms)
+    ✓ 5. TCond-019 — Menyimpan transaksi dengan metode QRIS tercatat di riwayat (1369ms)
+
+
+  5 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  5                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     TC-KASIR-001.cy.js                                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x777)
+     TC-KASIR-001.cy.js/TC-KASIR-001_1_keranjang-kosong.png                                         
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x745)
+     TC-KASIR-001.cy.js/TC-KASIR-001_2_ubah-jumlah.png                                              
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x777)
+     TC-KASIR-001.cy.js/TC-KASIR-001_3_item-terhapus.png                                            
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x901)
+     TC-KASIR-001.cy.js/TC-KASIR-001_4_total-beberapa-menu.png                                      
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x822)
+     TC-KASIR-001.cy.js/TC-KASIR-001_5_transaksi-tersimpan.png                                      
+
+
+  (Video)
+
+  -  Video output: /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/videos/TC-KASIR-001.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-LOGIN-001.cy.js                                                              (2 of 3)
+
+
+  TC-LOGIN-001 — Login Karyawan
+    ✓ 1. TCond-001 — Login dengan username dan password benar masuk ke dashboard (1916ms)
+    ✓ 2. TCond-003 — Login dengan password salah ditolak (922ms)
+    ✓ 3. TCond-004 — Login dengan username yang belum terdaftar ditolak (806ms)
+
+
+  3 passing (4s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  3                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     3 seconds                                                                        │
+  │ Spec Ran:     TC-LOGIN-001.cy.js                                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x914)
+     TC-LOGIN-001.cy.js/TC-LOGIN-001_1_login-berhasil.png                                           
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x633)
+     TC-LOGIN-001.cy.js/TC-LOGIN-001_2_password-salah.png                                           
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x633)
+     TC-LOGIN-001.cy.js/TC-LOGIN-001_3_username-tidak-terdaftar.png                                 
+
+
+  (Video)
+
+  -  Video output: /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/videos/TC-LOGIN-001.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  TC-RIWAYAT-001.cy.js                                                            (3 of 3)
+
+
+  TC-RIWAYAT-001 — Riwayat Transaksi
+    ✓ 1. TCond-026 — Mencari berdasarkan kode transaksi menampilkan transaksi itu saja (1556ms)
+    ✓ 2. TCond-026 — Mencari berdasarkan nama kasir hanya menampilkan transaksi kasir itu (4032ms)
+    ✓ 3. TCond-026 — Mencari berdasarkan nama menu hanya menampilkan transaksi berisi menu itu (990ms)
+    ✓ 4. TCond-027 — Filter status, kasir, dan metode menampilkan data yang sesuai (1118ms)
+    ✓ 5. TCond-028 — Filter tanggal menampilkan transaksi pada tanggal itu saja (980ms)
+    1) 6. TCond-026 — Pencarian tetap berfungsi saat teks diketik cepat (DEF-01)
+
+
+  5 passing (9s)
+  1 failing
+
+  1) TC-RIWAYAT-001 — Riwayat Transaksi
+       6. TCond-026 — Pencarian tetap berfungsi saat teks diketik cepat (DEF-01):
+     Error: The following error originated from your application code, not from Cypress.
+
+  > Maximum update depth exceeded. This can happen when a component repeatedly calls setState inside componentWillUpdate or componentDidUpdate. React limits the number of nested updates to prevent infinite loops.
+
+When Cypress detects uncaught errors originating from your application it will automatically fail the current test.
+
+This behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.
+
+https://on.cypress.io/uncaught-exception-from-application
+      at getRootForUpdatedFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:2633:166)
+      at enqueueConcurrentHookUpdate (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:2619:11)
+      at dispatchSetStateInternal (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:5160:14)
+      at dispatchSetState (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:5133:4)
+      at onChange (http://localhost:5173/src/pages/Transaksi.jsx:675:26)
+      at executeDispatch (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:9141:5)
+      at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:851:66)
+      at processDispatchQueue (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:9167:27)
+      at <unknown> (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:9454:5)
+      at batchedUpdates$1 (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=6feadda5:2044:12)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  6                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     9 seconds                                                                        │
+  │ Spec Ran:     TC-RIWAYAT-001.cy.js                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/    (1280x1085)
+     TC-RIWAYAT-001.cy.js/TC-RIWAYAT-001_1_cari-kode.png                                            
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/    (1280x1377)
+     TC-RIWAYAT-001.cy.js/TC-RIWAYAT-001_2_cari-kasir.png                                           
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/    (1280x1294)
+     TC-RIWAYAT-001.cy.js/TC-RIWAYAT-001_3_cari-menu.png                                            
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/    (1280x1211)
+     TC-RIWAYAT-001.cy.js/TC-RIWAYAT-001_4_filter-status-kasir-metode.png                           
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/    (1280x1377)
+     TC-RIWAYAT-001.cy.js/TC-RIWAYAT-001_5_filter-tanggal-hari-ini.png                              
+  -  /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/screenshots/     (1280x633)
+     TC-RIWAYAT-001.cy.js/TC-RIWAYAT-001 — Riwayat Transaksi -- 6. TCond-026 — Pencar               
+     ian tetap berfungsi saat teks diketik cepat (DEF-01) (failed).png                              
+
+
+  (Video)
+
+  -  Video output: /Users/macbookpro/College Thing/Praktikum PKPL/FinStock/e2e/cypress/videos/TC-RIWAYAT-001.cy.js.mp4
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  TC-KASIR-001.cy.js                       00:05        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  TC-LOGIN-001.cy.js                       00:03        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✖  TC-RIWAYAT-001.cy.js                     00:09        6        5        1        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✖  1 of 3 failed (33%)                      00:18       14       13        1        -        -  
+

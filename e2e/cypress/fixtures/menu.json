@@ -1,0 +1,6 @@
+{
+  "ayamBakar": { "id": 1, "nama": "Ayam Bakar", "harga": 25000 },
+  "nasiPutih": { "id": 3, "nama": "Nasi Putih", "harga": 5000 },
+  "esTehManis": { "id": 4, "nama": "Es Teh Manis", "harga": 5000 },
+  "jusAlpukat": { "id": 7, "nama": "Jus Alpukat", "harga": 15000 }
+}
